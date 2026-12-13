@@ -10,10 +10,9 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        ListNode curr=head ; ListNode prev=null;
-        ListNode temp;
+        ListNode next,prev=null,curr=head;
         while (curr!=null){
-            temp=curr.next;
+            ListNode temp=curr.next;
             curr.next=prev;
             prev=curr;
             curr=temp;
